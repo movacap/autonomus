@@ -1,0 +1,18 @@
+{
+  "goal_daily_cad": 1,
+  "initiatives": [
+    {
+      "id": "demeure",
+      "name": "Demeure Express — mises en demeure Québec",
+      "status": "lancement",
+      "started": "2026-11-28",
+      "price_cad": 14.99,
+      "stripe_product": "prod_ViGFdTUeWy7vBW",
+      "stripe_price": "price_1UgpjHGvo9bULJfXMA2JVKjV",
+      "path": "ventures/demeure",
+      "acquisition": ["SEO organique (guides)", "Google Search Console à soumettre"],
+      "kill_rule": "0 vente après 45 jours ET < 300 visites/mois → abandonner ou pivoter",
+      "scale_rule": "≥ 1 vente/jour sur 14 jours → nouveaux modèles, version anglaise, domaine dédié (accord requis)"
+    }
+  ]
+}

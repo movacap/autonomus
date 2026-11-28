@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Votre mise en demeure | Demeure Express</title><meta name="robots" content="noindex">
+<link rel="stylesheet" href="/style.css"></head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="/">Demeure<span>Express</span></a></div></header>
+<main class="wrap" style="padding-top:28px">
+  <div class="noprint">
+    <h1 id="h">Préparation de votre lettre…</h1>
+    <p id="msg">Merci pour votre achat. Conservez cette page dans vos favoris : ce lien vous permet de récupérer votre lettre à tout moment.</p>
+    <p><button class="btn" onclick="window.print()">Imprimer / Enregistrer en PDF</button> <button class="btn" style="background:#475569" id="dl">Télécharger (.doc modifiable)</button></p>
+    <div class="note"><strong>Prochaines étapes :</strong> relisez la lettre, signez-la, puis envoyez-la par un moyen qui prouve la réception (courrier recommandé, huissier). Conservez une copie et la preuve d'envoi.</div>
+    <p></p>
+  </div>
+  <div class="paper" id="letter"></div>
+</main>
+<footer class="noprint"><div class="wrap">Modèle de lettre et information juridique générale — ne constitue pas un avis juridique. · <a href="/conditions.html">Conditions</a></div></footer>
+<script>
+(function(){
+  var id = new URLSearchParams(location.search).get("session_id") || "", tries = 0, paras = [];
+  function load(){
+    fetch("/api/letter?session_id=" + encodeURIComponent(id)).then(function(r){return r.json().then(function(j){return {s:r.status,j:j};});}).then(function(x){
+      if (x.s === 402 && tries++ < 10) return setTimeout(load, 2000);
+      if (x.s !== 200) { document.getElementById("h").textContent = "Un instant…"; document.getElementById("msg").textContent = x.j.error || "Erreur."; return; }
+      paras = x.j.paragraphs;
+      document.getElementById("h").textContent = "Votre lettre est prête";
+      var el = document.getElementById("letter"); el.textContent = "";
+      paras.forEach(function(t){ var p = document.createElement("p"); p.textContent = t; el.appendChild(p); });
+    });
+  }
+  document.getElementById("dl").onclick = function(){
+    if (!paras.length) return;
+    var esc = function(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/\n/g,"<br>"); };
+    var html = '<html><head><meta charset="utf-8"></head><body style="font-family:Times New Roman;font-size:12pt">' + paras.map(function(t){return "<p>"+esc(t)+"</p>";}).join("") + "</body></html>";
+    var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob(["﻿", html], {type:"application/msword"})); a.download = "mise-en-demeure.doc"; a.click();
+  };
+  load();
+})();
+</script>
+</body></html>
