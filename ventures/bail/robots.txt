@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 Disallow: /merci.html
-Sitemap: https://bail-express.vercel.app/sitemap.xml
+Sitemap: https://bail-express-nine.vercel.app/sitemap.xml

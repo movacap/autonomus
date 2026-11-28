@@ -5,6 +5,9 @@ Objectif : générer des revenus réels et légitimes sur Stripe, entièrement a
 | Dossier | Rôle |
 |---|---|
 | `ventures/demeure/` | **Demeure Express** : générateur de mises en demeure (Québec), 14,99 $. Site statique + 2 fonctions Vercel (`/api/checkout`, `/api/letter`), sans base de données : les champs de la lettre voyagent dans les métadonnées de la session Stripe Checkout. |
+| `ventures/_engine/` | Moteur commun : `build_site.py` génère un site de lettres complet (accueil, aperçu, paiement par lien Stripe, page de livraison, guides SEO, sitemap). |
+| `ventures/bail/` | **Bail Express** (https://bail-express-nine.vercel.app) : lettres de locataires, 6,99 $. |
+| `ventures/resilier/` | **Résilier Facile** (https://resilier-facile-delta.vercel.app) : lettres de résiliation, 4,99 $. |
 | `ops/stripe_report.py` | Rapport quotidien : revenus par initiative (`metadata.venture`), frais, dépenses, profit. |
 | `ops/initiatives.json` | Registre des initiatives, règles d'abandon et de croissance. |
 | `ops/expenses.json` | Registre des dépenses (vide : aucune dépense autorisée à ce jour). |

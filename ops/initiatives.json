@@ -17,7 +17,39 @@
       "kill_rule": "0 vente après 45 jours ET < 300 visites/mois → abandonner ou pivoter",
       "scale_rule": "≥ 1 vente/jour sur 14 jours → nouveaux modèles, version anglaise, domaine dédié (accord requis)",
       "stripe_payment_link": "plink_1UgqHZGvo9bULJfXSclWqeeP",
-      "checkout_mode": "payment_link (fallback automatique si STRIPE_SECRET_KEY absent de Vercel)"
+      "checkout_mode": "payment_link (fallback automatique si STRIPE_SECRET_KEY absent de Vercel)",
+      "url": "https://demeure-express.vercel.app"
+    },
+    {
+      "id": "bail",
+      "name": "Bail Express — lettres de locataires Québec",
+      "status": "lancement",
+      "started": "2026-11-28",
+      "price_cad": 6.99,
+      "stripe_product": "prod_ViIMYhrZ6wgy2W",
+      "stripe_price": "price_1Ugrm4Gvo9bULJfXT1Vm0ZQe",
+      "stripe_payment_link": "plink_1Ugrm4Gvo9bULJfXxnsUVaxk",
+      "url": "https://bail-express-nine.vercel.app",
+      "path": "ventures/bail",
+      "vercel_project": "prj_wrVyAJOPIn9UGai22V1DbFF9oeAl",
+      "seasonality": "Pic janvier-mars (avis d'augmentation et de non-renouvellement pour les baux du 1er juillet)",
+      "kill_rule": "0 vente après 60 jours incluant la saison janvier-mars → abandonner",
+      "scale_rule": "≥ 1 vente/jour → nouveaux modèles (TAL, dépôt, reprise de logement)"
+    },
+    {
+      "id": "resilier",
+      "name": "Résilier Facile — lettres de résiliation Québec",
+      "status": "lancement",
+      "started": "2026-11-28",
+      "price_cad": 4.99,
+      "stripe_product": "prod_ViIMmgP2hq6oqe",
+      "stripe_price": "price_1Ugrm5Gvo9bULJfX0voalnDs",
+      "stripe_payment_link": "plink_1Ugrm5Gvo9bULJfXnmrovUxc",
+      "url": "https://resilier-facile-delta.vercel.app",
+      "path": "ventures/resilier",
+      "vercel_project": "prj_Zyl9FLTIStydpmXUPYC0SecMGuCA",
+      "kill_rule": "0 vente après 45 jours ET < 300 visites/mois → abandonner",
+      "scale_rule": "≥ 1 vente/jour → pages par type de service (gym, télécom, alarme)"
     }
   ]
 }

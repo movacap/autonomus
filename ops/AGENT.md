@@ -11,6 +11,21 @@ Lu à chaque exécution quotidienne (tâche planifiée, nouvelle session cloud).
 7. Le propriétaire veut un fonctionnement **sans aucune intervention de sa part et sans coût**. Ne lui demander aucune action ; trouver des solutions automatiques gratuites. Le paiement passe par le lien Stripe `plink_1UgqHZGvo9bULJfXSclWqeeP` : tout l'argent arrive sur son compte Stripe.
 6. Travailler sur la branche `claude/dreamy-dirac-sugtun` ; ne pas pousser ailleurs.
 
+## Portefeuille
+| Site | URL | Prix | Lien Stripe |
+|---|---|---|---|
+| Demeure Express | https://demeure-express.vercel.app | 14,99 $ | plink_1UgqHZGvo9bULJfXSclWqeeP |
+| Bail Express | https://bail-express-nine.vercel.app | 6,99 $ | plink_1Ugrm4Gvo9bULJfXxnsUVaxk |
+| Résilier Facile | https://resilier-facile-delta.vercel.app | 4,99 $ | plink_1Ugrm5Gvo9bULJfXnmrovUxc |
+
+Bail Express et Résilier Facile sont générés par `ventures/_engine/build_site.py <id>` à partir de `ventures/<id>/site.json` (textes, FAQ, guides) et `letters_def.js` (modèles). Pour modifier un de ces sites, éditer ces deux fichiers puis relancer le build ; ne jamais éditer les HTML générés.
+
+### Lancer un nouveau site (coût nul)
+1. `ventures/<id>/letters_def.js` + `site.json` (copier un site existant), `payment_link` = "PENDING".
+2. Build, commit, push. Créer le projet Vercel (équipe YooGrow, rootDirectory `ventures/<id>`) si l'outil Vercel est disponible ; sinon documenter dans le rapport.
+3. Créer produit + prix + lien de paiement Stripe (`metadata[venture]=<id>`, `payment_intent_data[metadata][venture]=<id>`, redirection vers `<url>/merci.html?session_id={CHECKOUT_SESSION_ID}`).
+4. Mettre le lien et l'URL réelle dans `site.json`, rebuild, push ; ajouter l'initiative dans `ops/initiatives.json`.
+
 ## Routine quotidienne
 1. `git pull` sur la branche.
 2. `python3 ops/stripe_report.py --write` → rapport d'hier dans `reports/AAAA-MM-JJ.md` + `ops/ledger.csv`.
