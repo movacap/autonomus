@@ -8,6 +8,7 @@ Lu à chaque exécution quotidienne (tâche planifiée, nouvelle session cloud).
 3. Demeure Express fournit de l'**information juridique générale**, jamais d'avis juridique personnalisé.
 4. Ne jamais compter les revenus des autres activités du compte Stripe comme profit autonome : seule `metadata.venture` fait foi.
 5. Ne jamais afficher ni committer de secret. La clé Stripe est injectée par le proxy (`STRIPE_SECRET_KEY=proxy-injected` si un script en exige une).
+7. Le propriétaire veut un fonctionnement **sans aucune intervention de sa part et sans coût**. Ne lui demander aucune action ; trouver des solutions automatiques gratuites. Le paiement passe par le lien Stripe `plink_1UgqHZGvo9bULJfXSclWqeeP` : tout l'argent arrive sur son compte Stripe.
 6. Travailler sur la branche `claude/dreamy-dirac-sugtun` ; ne pas pousser ailleurs.
 
 ## Routine quotidienne

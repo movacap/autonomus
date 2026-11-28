@@ -1,8 +1,9 @@
 (function () {
   "use strict";
   var L = window.LETTERS, current = null, values = {};
+  var PAYMENT_LINK = "https://buy.stripe.com/dRmbJ14W4cLS7xE5zU83C00";
   var $ = function (id) { return document.getElementById(id); };
-  try { values = JSON.parse(sessionStorage.getItem("de_values") || "{}"); } catch (e) {}
+  try { values = JSON.parse(localStorage.getItem("de_values") || "{}"); } catch (e) {}
 
   var typesEl = $("types");
   Object.keys(L.TYPES).forEach(function (k) {
@@ -35,7 +36,7 @@
     try { history.replaceState(null, "", "#" + k); } catch (e) {}
   }
 
-  function save() { try { sessionStorage.setItem("de_values", JSON.stringify(values)); } catch (e) {} }
+  function save() { try { localStorage.setItem("de_values", JSON.stringify(values)); } catch (e) {} }
 
   function render() {
     if (!current) return;
@@ -65,10 +66,19 @@
     if (!v.ok) { err.textContent = v.errors[0]; return; }
     if (!$("accept").checked) { err.textContent = "Veuillez accepter les conditions."; return; }
     var btn = $("pay"); btn.disabled = true; btn.textContent = "Redirection vers le paiement…";
+    // Commande conservée dans ce navigateur : la page de confirmation reconstitue la lettre.
+    try { localStorage.setItem("de_order", JSON.stringify({ type: current, data: v.data, at: Date.now() })); } catch (e2) {}
     fetch("/api/checkout", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ type: current, fields: values, accept: true }) })
-      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
-      .then(function (x) { if (x.ok && x.j.url) location.href = x.j.url; else throw new Error(x.j.error || "Erreur"); })
-      .catch(function (ex) { err.textContent = ex.message; btn.disabled = false; btn.textContent = "Obtenir ma lettre complète — 14,99 $"; });
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, s: r.status, j: j }; }); })
+      .then(function (x) {
+        if (x.ok && x.j.url) location.href = x.j.url;
+        else if (x.s === 400) throw new Error(x.j.error || "Erreur");
+        else location.href = PAYMENT_LINK; // paiement via lien Stripe
+      })
+      .catch(function (ex) {
+        if (ex && ex.message && ex.message !== "Failed to fetch") { err.textContent = ex.message; btn.disabled = false; btn.textContent = "Obtenir ma lettre complète — 14,99 $"; }
+        else location.href = PAYMENT_LINK;
+      });
   };
 
   var h = location.hash.slice(1);

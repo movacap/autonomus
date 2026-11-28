@@ -10,9 +10,14 @@
       "stripe_product": "prod_ViGFdTUeWy7vBW",
       "stripe_price": "price_1UgpjHGvo9bULJfXMA2JVKjV",
       "path": "ventures/demeure",
-      "acquisition": ["SEO organique (guides)", "Google Search Console à soumettre"],
+      "acquisition": [
+        "SEO organique (guides)",
+        "Google Search Console à soumettre"
+      ],
       "kill_rule": "0 vente après 45 jours ET < 300 visites/mois → abandonner ou pivoter",
-      "scale_rule": "≥ 1 vente/jour sur 14 jours → nouveaux modèles, version anglaise, domaine dédié (accord requis)"
+      "scale_rule": "≥ 1 vente/jour sur 14 jours → nouveaux modèles, version anglaise, domaine dédié (accord requis)",
+      "stripe_payment_link": "plink_1UgqHZGvo9bULJfXSclWqeeP",
+      "checkout_mode": "payment_link (fallback automatique si STRIPE_SECRET_KEY absent de Vercel)"
     }
   ]
 }
