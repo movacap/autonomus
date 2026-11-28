@@ -1,0 +1,79 @@
+{
+  "id": "bail",
+  "brand": ["Bail", "Express"],
+  "color": "#0f766e",
+  "price": "6.99",
+  "price_label": "6,99 $",
+  "payment_link": "PENDING",
+  "base_url": "https://bail-express.vercel.app",
+  "product_name": "Lettre de locataire personnalisée (Québec)",
+  "file_name": "lettre-locataire.doc",
+  "title": "Refus d'augmentation de loyer, avis de non-renouvellement : lettres de locataire au Québec | Bail Express",
+  "description": "Rédigez en 3 minutes votre lettre au propriétaire : refus d'augmentation de loyer, avis de non-renouvellement, demande de réparations, sous-location. Aperçu gratuit, 6,99 $.",
+  "h1": "Vos lettres au propriétaire, prêtes en 3 minutes.",
+  "lead": "Hausse de loyer à refuser ? Déménagement à annoncer ? Réparations qui traînent ? Remplissez le formulaire, voyez l'aperçu gratuitement et obtenez une lettre claire, qui cite les bons articles du Code civil du Québec.",
+  "cta_short": "Rédiger ma lettre",
+  "badges": ["Aperçu gratuit avant de payer", "6,99 $ — paiement unique", "Lettre immédiate", "Paiement sécurisé par Stripe"],
+  "why_title": "Les délais comptent",
+  "why": "Au Québec, la plupart des démarches entre locataire et propriétaire se font par écrit et dans des délais précis : un mois pour refuser une augmentation de loyer après la réception de l'avis, trois à six mois avant la fin d'un bail de 12 mois pour annoncer que vous partez. Une lettre claire, envoyée à temps, protège vos droits.",
+  "steps": ["Choisissez votre situation.", "Remplissez le formulaire et vérifiez l'aperçu gratuit.", "Payez 6,99 $ et imprimez la lettre complète.", "Signez-la et envoyez-la par courrier recommandé."],
+  "next_steps": "relisez la lettre, signez-la, puis envoyez-la par un moyen qui prouve la réception (courrier recommandé ou remise en main propre contre signature). Conservez une copie et la preuve d'envoi. Respectez les délais prévus par la loi.",
+  "disclaimer": "Bail Express fournit des modèles de lettres et de l'information juridique générale. Ce site n'est pas un cabinet d'avocats, n'est pas affilié au Tribunal administratif du logement et ne fournit pas d'avis juridique.",
+  "faq": [
+    ["Si je refuse l'augmentation, dois-je déménager ?", "Non. Refuser la modification ne met pas fin au bail : vous restez dans le logement. Le propriétaire peut alors, dans le mois suivant la réception de votre refus, demander au Tribunal administratif du logement de fixer le loyer. S'il ne le fait pas, le bail est reconduit aux mêmes conditions."],
+    ["Combien de temps ai-je pour répondre à un avis d'augmentation ?", "Un mois à compter de la réception de l'avis. Si vous ne répondez pas, vous êtes réputé avoir accepté la modification."],
+    ["Quand dois-je aviser que je quitte mon logement ?", "Pour un bail de 12 mois ou plus : entre trois et six mois avant la fin du bail. Pour un bail de moins de 12 mois : entre un et deux mois avant la fin. Pour un bail à durée indéterminée : un à deux mois à l'avance."],
+    ["Comment envoyer la lettre ?", "Par un moyen qui prouve la réception : courrier recommandé, ou remise en main propre contre une copie signée par le propriétaire. Gardez une copie."],
+    ["Mes informations sont-elles envoyées quelque part ?", "Non. Les informations du formulaire restent dans votre navigateur. Seul le paiement passe par Stripe."]
+  ],
+  "guides": [
+    {
+      "slug": "refuser-augmentation-loyer-quebec", "type": "refus_augmentation",
+      "title": "Refuser une augmentation de loyer au Québec : lettre et délais",
+      "desc": "Vous avez reçu un avis d'augmentation de loyer ? Vous avez un mois pour le refuser par écrit, sans devoir déménager. Voici comment faire.",
+      "h1": "Refuser une augmentation de loyer au Québec",
+      "sections": [
+        ["Le délai d'un mois", "Le locataire qui reçoit un avis de modification du bail (par exemple une hausse de loyer) dispose d'un mois à compter de sa réception pour aviser le propriétaire qu'il refuse. S'il ne répond pas dans ce délai, il est réputé avoir accepté (article 1945 du Code civil du Québec)."],
+        ["Refuser ne veut pas dire partir", "En refusant la modification, vous restez dans le logement : le bail est reconduit. C'est alors au propriétaire, s'il tient à l'augmentation, de s'adresser au Tribunal administratif du logement dans le mois suivant la réception de votre refus pour faire fixer le loyer. S'il ne le fait pas, le bail est reconduit aux mêmes conditions."],
+        ["Que doit contenir la lettre ?", "Vos coordonnées et l'adresse du logement, la date de réception de l'avis, le loyer actuel et le loyer proposé, et une phrase claire indiquant que vous refusez la modification et que vous ne quittez pas le logement."],
+        ["Et si on négocie ?", "Rien n'empêche de discuter d'un montant avec le propriétaire. Mais pour protéger vos droits, envoyez votre refus écrit avant la fin du délai d'un mois."]
+      ]
+    },
+    {
+      "slug": "avis-non-renouvellement-bail-quebec", "type": "non_renouvellement",
+      "title": "Avis de non-renouvellement de bail au Québec : délais et modèle",
+      "desc": "Vous déménagez le 1er juillet ? Le locataire doit aviser le propriétaire de 3 à 6 mois avant la fin d'un bail de 12 mois. Délais et lettre.",
+      "h1": "Avis de non-renouvellement de bail",
+      "sections": [
+        ["Les délais à respecter", "Selon l'article 1946 du Code civil du Québec, le locataire qui veut quitter le logement à la fin du bail doit en aviser le propriétaire : entre trois et six mois avant la fin d'un bail de 12 mois ou plus ; entre un et deux mois avant la fin d'un bail de moins de 12 mois ; entre un et deux mois à l'avance pour un bail à durée indéterminée."],
+        ["Exemple pour un bail se terminant le 30 juin", "L'avis doit être reçu par le propriétaire entre le 1er janvier et le 31 mars. Après ce délai, sans entente avec le propriétaire, le bail se reconduit automatiquement."],
+        ["Le contenu de l'avis", "Vos coordonnées, l'adresse du logement, la date de fin du bail et une phrase claire indiquant que vous ne renouvelez pas le bail et que vous quitterez les lieux à cette date."],
+        ["Les visites", "Après l'avis, le propriétaire peut faire visiter le logement à des locataires potentiels ; il doit en principe vous en informer, et les visites se font à des heures raisonnables."]
+      ]
+    },
+    {
+      "slug": "demande-reparations-proprietaire-quebec", "type": "reparations",
+      "title": "Lettre de demande de réparations au propriétaire (Québec)",
+      "desc": "Moisissure, chauffage défaillant, infiltration d'eau : comment demander par écrit à votre propriétaire d'effectuer les réparations.",
+      "h1": "Demande de réparations au propriétaire",
+      "sections": [
+        ["Les obligations du propriétaire", "Le locateur doit délivrer le logement en bon état de réparation et en procurer la jouissance paisible (article 1854 du Code civil du Québec). Il doit faire toutes les réparations nécessaires, à l'exception des menues réparations d'entretien, qui reviennent au locataire sauf si elles résultent de la vétusté ou d'une force majeure (article 1864 C.c.Q.)."],
+        ["Pourquoi écrire ?", "Une demande écrite, datée et précise fixe le point de départ : elle prouve que le propriétaire a été informé et qu'un délai lui a été accordé. C'est un élément important si vous devez vous adresser au Tribunal administratif du logement."],
+        ["Le contenu", "Le problème, depuis quand il existe, ses conséquences, et un délai raisonnable pour agir. Conservez des photos datées et vos échanges."],
+        ["Urgence", "Pour une réparation urgente et nécessaire à la conservation ou à la jouissance du logement, des règles particulières existent. Renseignez-vous avant d'effectuer vous-même des travaux."]
+      ]
+    },
+    {
+      "slug": "sous-location-cession-bail-quebec", "type": "sous_location",
+      "title": "Cession de bail ou sous-location au Québec : la lettre au propriétaire",
+      "desc": "Vous voulez partir avant la fin du bail ? La cession ou la sous-location doit être annoncée par écrit au propriétaire, qui a 15 jours pour répondre.",
+      "h1": "Cession de bail ou sous-location",
+      "sections": [
+        ["Le principe", "Le locataire peut sous-louer tout ou partie du logement ou céder son bail, avec le consentement du locateur, qui ne peut le refuser sans motif sérieux (article 1870 du Code civil du Québec)."],
+        ["L'avis écrit", "Le locataire doit aviser le locateur de son intention et lui indiquer le nom et l'adresse de la personne à qui il entend sous-louer ou céder le bail."],
+        ["Le délai de 15 jours", "Si le locateur refuse, il doit indiquer ses motifs au locataire dans les 15 jours de la réception de l'avis ; sinon, il est réputé avoir consenti (article 1871 C.c.Q.)."],
+        ["Cession ou sous-location ?", "Avec la cession, le nouveau locataire vous remplace et vous êtes en principe libéré de vos obligations. Avec la sous-location, vous restez locataire et responsable envers le propriétaire."]
+      ]
+    }
+  ]
+}

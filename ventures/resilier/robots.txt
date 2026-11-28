@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /merci.html
+Sitemap: https://resilier-facile.vercel.app/sitemap.xml

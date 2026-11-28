@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Votre lettre | RésilierFacile</title><meta name="description" content="Résiliez votre abonnement de gym, votre forfait cellulaire ou internet, ou arrêtez des prélèvements automatiques. Lettre conforme à la Loi sur la protection du consommateur en 2 minutes, 4,99 $."><link rel="canonical" href="https://resilier-facile.vercel.app/merci.html">
+<link rel="stylesheet" href="/style.css"><style>:root{--accent:#7c3aed}</style><meta name="robots" content="noindex"></head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="/">Résilier<span>Facile</span></a><a href="/#formulaire">Résilier maintenant</a></div></header>
+
+<main class="wrap" style="padding-top:28px">
+  <div class="noprint">
+    <h1 id="h">Préparation de votre lettre…</h1>
+    <p id="msg">Merci pour votre achat. Gardez cette page ouverte ou imprimez votre lettre dès maintenant.</p>
+    <p><button class="btn" onclick="window.print()">Imprimer / Enregistrer en PDF</button> <button class="btn" style="background:#475569" id="dl">Télécharger (.doc modifiable)</button></p>
+    <div class="note"><strong>Prochaines étapes :</strong> envoyez la lettre par un moyen qui laisse une preuve (courrier recommandé, ou courriel en conservant une capture d&#x27;écran de l&#x27;envoi). Conservez une copie. Surveillez votre relevé : si des prélèvements continuent, contactez votre institution financière.</div><p></p>
+  </div>
+  <div class="paper" id="letter"></div>
+</main>
+<footer><div class="wrap">Résilier Facile fournit des modèles de lettres et de l&#x27;information juridique générale. Ce site n&#x27;est affilié à aucune entreprise ni à l&#x27;Office de la protection du consommateur et ne fournit pas d&#x27;avis juridique. · <a href="/conditions.html">Conditions et confidentialité</a></div></footer>
+<script>window.SITE={"id": "resilier", "paymentLink": "PENDING", "priceLabel": "4,99 $"};</script><script src="/letters_def.js"></script><script src="/engine.js"></script>
+<script>
+(function(){
+  var id = new URLSearchParams(location.search).get("session_id") || "", paras = [], o = null;
+  try { o = JSON.parse(localStorage.getItem("resilier_order") || "null"); } catch (e) {}
+  if (!/^cs_(live|test)_[A-Za-z0-9]+$/.test(id) || !o || !LETTERS.TYPES[o.type]) {
+    document.getElementById("h").textContent = "Lettre introuvable sur cet appareil";
+    document.getElementById("msg").textContent = "Ouvrez ce lien dans le navigateur où vous avez rempli le formulaire. En cas de problème, répondez à votre reçu de paiement.";
+  } else {
+    paras = LETTERS.compose(o.type, LETTERS.validate(o.type, o.data).data, new Date(o.at));
+    document.getElementById("h").textContent = "Votre lettre est prête";
+    var el = document.getElementById("letter");
+    paras.forEach(function(t){ var p = document.createElement("p"); p.textContent = t; el.appendChild(p); });
+  }
+  document.getElementById("dl").onclick = function(){
+    if (!paras.length) return;
+    var esc = function(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/\n/g,"<br>"); };
+    var h = '<html><head><meta charset="utf-8"></head><body style="font-family:Times New Roman;font-size:12pt">' + paras.map(function(t){return "<p>"+esc(t)+"</p>";}).join("") + "</body></html>";
+    var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob(["\ufeff", h], {type:"application/msword"})); a.download = "lettre-resiliation.doc"; a.click();
+  };
+})();
+</script>
+</body></html>

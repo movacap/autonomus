@@ -1,0 +1,67 @@
+{
+  "id": "resilier",
+  "brand": ["Résilier", "Facile"],
+  "color": "#7c3aed",
+  "price": "4.99",
+  "price_label": "4,99 $",
+  "payment_link": "PENDING",
+  "base_url": "https://resilier-facile.vercel.app",
+  "product_name": "Lettre de résiliation personnalisée (Québec)",
+  "file_name": "lettre-resiliation.doc",
+  "title": "Lettre de résiliation au Québec : gym, cellulaire, internet, abonnement | Résilier Facile",
+  "description": "Résiliez votre abonnement de gym, votre forfait cellulaire ou internet, ou arrêtez des prélèvements automatiques. Lettre conforme à la Loi sur la protection du consommateur en 2 minutes, 4,99 $.",
+  "h1": "Résiliez n'importe quel abonnement en 2 minutes.",
+  "lead": "Gym, cellulaire, internet, cours, abonnement ou prélèvements automatiques : remplissez le formulaire, voyez l'aperçu gratuitement et obtenez une lettre de résiliation claire, qui rappelle vos droits au commerçant.",
+  "cta_short": "Résilier maintenant",
+  "badges": ["Aperçu gratuit avant de payer", "4,99 $ — paiement unique", "Lettre immédiate", "Paiement sécurisé par Stripe"],
+  "why_title": "Vos droits de consommateur",
+  "why": "Au Québec, la Loi sur la protection du consommateur permet de résilier en tout temps de nombreux contrats, comme les abonnements de centre d'entraînement ou les forfaits de cellulaire et d'internet, en envoyant un avis écrit. Elle limite aussi les frais que le commerçant peut exiger. Une lettre écrite vous laisse une preuve datée.",
+  "steps": ["Choisissez le type de contrat.", "Remplissez le formulaire et vérifiez l'aperçu gratuit.", "Payez 4,99 $ et imprimez ou copiez la lettre.", "Envoyez-la par courrier recommandé ou par courriel, et gardez une preuve."],
+  "next_steps": "envoyez la lettre par un moyen qui laisse une preuve (courrier recommandé, ou courriel en conservant une capture d'écran de l'envoi). Conservez une copie. Surveillez votre relevé : si des prélèvements continuent, contactez votre institution financière.",
+  "disclaimer": "Résilier Facile fournit des modèles de lettres et de l'information juridique générale. Ce site n'est affilié à aucune entreprise ni à l'Office de la protection du consommateur et ne fournit pas d'avis juridique.",
+  "faq": [
+    ["Puis-je résilier mon abonnement de gym avant la fin ?", "Oui, en général. Pour les contrats de service à exécution successive visés par la Loi sur la protection du consommateur (centre d'entraînement, cours, soins esthétiques, etc.), le consommateur peut résilier à tout moment par avis écrit. Si le service a commencé, le commerçant ne peut exiger que le prix des services fournis et une pénalité d'au plus 50 $ ou 10 % du prix des services non fournis, selon le montant le moins élevé."],
+    ["Et mon forfait cellulaire ou internet ?", "La loi permet de résilier en tout temps un contrat de téléphonie, d'internet ou de télévision au moyen d'un avis au commerçant. Des frais limités peuvent s'appliquer si vous avez reçu un appareil ou un rabais lié à la durée du contrat."],
+    ["Comment arrêter des prélèvements automatiques ?", "Envoyez un avis de révocation à l'entreprise et informez votre institution financière. Gardez une copie de l'avis."],
+    ["Puis-je envoyer la lettre par courriel ?", "Oui, si l'entreprise accepte les avis par courriel. Conservez une preuve de l'envoi. Le courrier recommandé reste la preuve la plus solide."],
+    ["Mes informations sont-elles envoyées quelque part ?", "Non. Les informations du formulaire restent dans votre navigateur. Seul le paiement passe par Stripe."]
+  ],
+  "guides": [
+    {
+      "slug": "resilier-abonnement-gym-quebec", "type": "gym",
+      "title": "Résilier un abonnement de gym au Québec : vos droits et la lettre",
+      "desc": "Votre centre d'entraînement refuse de vous laisser partir ? La Loi sur la protection du consommateur permet de résilier en tout temps, avec une pénalité plafonnée.",
+      "h1": "Résilier un abonnement de gym au Québec",
+      "sections": [
+        ["Un droit de résiliation en tout temps", "Les abonnements de centre d'entraînement font partie des contrats de service à exécution successive encadrés par la Loi sur la protection du consommateur. Le consommateur peut résilier le contrat à tout moment en envoyant un avis écrit au commerçant (article 193 LPC)."],
+        ["Combien ça peut coûter ?", "Si le service n'a pas commencé, la résiliation se fait sans frais. S'il a commencé, le commerçant peut seulement exiger le prix des services fournis et une pénalité qui ne peut dépasser la moins élevée de ces deux sommes : 50 $, ou 10 % du prix des services non fournis."],
+        ["Comment faire ?", "Envoyez une lettre de résiliation par un moyen qui laisse une preuve. Indiquez votre numéro de membre, la date du contrat et demandez la confirmation de l'arrêt des prélèvements."],
+        ["Les autres services visés", "Les mêmes règles s'appliquent notamment aux cours et à l'enseignement privé, aux soins esthétiques, aux services d'amaigrissement et aux agences de rencontre."]
+      ]
+    },
+    {
+      "slug": "resilier-forfait-cellulaire-internet-quebec", "type": "telecom",
+      "title": "Résilier un forfait cellulaire ou internet au Québec",
+      "desc": "Vous changez de fournisseur ? Au Québec, un contrat de cellulaire, d'internet ou de télévision peut être résilié en tout temps par simple avis. Lettre et conseils.",
+      "h1": "Résilier un forfait cellulaire ou internet",
+      "sections": [
+        ["Le principe", "La Loi sur la protection du consommateur permet de résilier en tout temps un contrat de service de téléphonie cellulaire, d'internet ou de télévision au moyen d'un avis au commerçant. La résiliation prend effet à l'envoi de l'avis ou à la date indiquée."],
+        ["Les frais possibles", "Si vous avez obtenu un appareil à prix réduit ou un rabais lié à la durée, des frais de résiliation peuvent s'appliquer, mais la loi les limite. Demandez par écrit le calcul exact."],
+        ["Le transfert de numéro", "Si vous transférez votre numéro chez un nouveau fournisseur, le transfert peut mettre fin au service chez l'ancien. Envoyer un avis écrit reste une bonne façon de fixer la date et d'éviter une double facturation."],
+        ["L'équipement", "Demandez comment retourner le modem ou le décodeur qui appartient au fournisseur, et conservez la preuve du retour."]
+      ]
+    },
+    {
+      "slug": "arreter-prelevements-automatiques", "type": "prelevements",
+      "title": "Arrêter des prélèvements automatiques : lettre de révocation",
+      "desc": "Une entreprise continue de prélever de l'argent sur votre compte ? Voici comment révoquer une autorisation de débits préautorisés.",
+      "h1": "Arrêter des prélèvements automatiques",
+      "sections": [
+        ["Qu'est-ce qu'un débit préautorisé ?", "C'est une autorisation que vous avez donnée à une entreprise de prélever des sommes directement sur votre compte bancaire, par exemple pour un abonnement."],
+        ["Révoquer l'autorisation", "Vous pouvez révoquer cette autorisation en avisant l'entreprise. Un délai de traitement peut s'appliquer ; vérifiez les modalités prévues dans votre entente."],
+        ["Prévenez votre institution financière", "Informez aussi votre banque ou votre caisse. Si un prélèvement non autorisé ou non conforme a lieu, des démarches de remboursement peuvent être possibles auprès d'elle dans certains délais."],
+        ["Gardez des preuves", "Conservez une copie de votre avis, la date d'envoi et vos relevés de compte."]
+      ]
+    }
+  ]
+}
